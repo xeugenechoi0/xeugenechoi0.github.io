@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eugene Choi, PhD student at UNIST. Research interests and publications.">
+  <meta name="color-scheme" content="only light">
+  <title>Eugene Choi</title>
+  <style>
+    :root {
+      color-scheme: only light;
+      --ink: #161616;
+      --secondary: #595959;
+      --rule: #dedede;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #fff; }
+
+    main {
+      width: min(100%, 638px);
+      margin-inline: auto;
+      padding: 63px 34px 52px;
+    }
+
+    h1, h2, p, ul { margin: 0; }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -.025em;
+    }
+
+    .position {
+      margin-top: 8px;
+      color: var(--secondary);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .profile-links {
+      margin-top: 14px;
+      font-size: 13px;
+    }
+
+    .profile-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+    }
+
+    a {
+      color: inherit;
+      text-underline-offset: .23em;
+      text-decoration-thickness: 1px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    main > section {
+      margin-top: 37px;
+      padding-top: 25px;
+      border-top: 1px solid var(--rule);
+    }
+
+    h2 {
+      margin-bottom: 4px;
+      font-size: 16px;
+      font-weight: 650;
+    }
+
+    .interest p { font-size: 15px; line-height: 1.6; }
+
+    .publications ul { padding: 0; list-style: none; }
+    .publications li { padding-block: 15px; }
+    .publications li + li { border-top: 1px solid var(--rule); }
+
+    .publications a {
+      font-size: 16px;
+      font-weight: 550;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+
+    .publications a:hover, .publications a:focus-visible { text-decoration: underline; }
+
+    .journal {
+      margin-top: 4px;
+      color: var(--secondary);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 665px) {
+      main { padding: 43px 26px 36px; }
+      h1 { font-size: 25px; }
+      main > section { margin-top: 23px; padding-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Eugene Choi</h1>
+      <p class="position">PhD student at UNIST</p>
+      <nav class="profile-links" aria-label="Profile links">
+        <a href="https://inspirehep.net/authors/2718565">INSPIRE-HEP</a>
+      </nav>
+    </header>
+
+    <section class="interest" aria-labelledby="interest">
+      <h2 id="interest">Interest</h2>
+      <p>I am interested in quantum gravity and string theory. My long-term goal is to understand the fundamental principles of nature. I am currently a member of the <a href="https://rakkyeongseong.github.io/index.html">Rak-Kyeong Seong Research Group</a>.</p>
+    </section>
+
+    <section class="publications" aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <ul>
+        <li>
+          <a href="https://arxiv.org/abs/2410.18476">Futaki invariants and reflexive polygons</a>
+          <p class="journal">J. Math. Phys. · 2025</p>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2310.19276">Machine learning regularization for the minimum volume formula of toric Calabi–Yau 3-folds</a>
+          <p class="journal">Phys. Rev. D · 2024</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
